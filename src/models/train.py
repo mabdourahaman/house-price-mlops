@@ -15,8 +15,8 @@ import logging
 from pathlib import Path
 import json
 import joblib
-import mlflow
-import mlflow.sklearn
+import mlflow #type:ignore
+import mlflow.sklearn #type:ignore
 import numpy as np
 import pandas as pd
 import yaml
